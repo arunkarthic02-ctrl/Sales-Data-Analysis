@@ -205,3 +205,8 @@ All metrics and insights are computed dynamically from the cleaned and filtered 
 
 - **GitHub:** [https://github.com/arunkarthic02-ctrl](https://github.com/arunkarthic02-ctrl)
 - **GitHub Username:** `arunkarthic02-ctrl`
+## 🌐 Live Demo
+
+Try the interactive dashboard here:
+
+[Sales Data Analysis Dashboard](https://sales-data-analysis-y7yaqqbqqvxjxt4paf6cfu.streamlit.app/)
